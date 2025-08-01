@@ -1,0 +1,15 @@
+.app {
+  text-align: center;
+  margin-top: 50px;
+  font-family: sans-serif;
+  padding: 20px;
+}
+textarea {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+}
+p {
+  font-size: 18px;
+  margin-top: 10px;
+}
